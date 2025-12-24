@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<!-- 
+    Лендинг-пейдж для IT-стартапа EduGreenTech
+    Платформа на стыке EdTech и GreenTech для корпоративного обучения
+    Целевая аудитория: инвесторы и B2B-клиенты
+-->
+<html lang="ru">
+<head>
+    <!-- Базовые мета-теги для кодировки и адаптивности -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO мета-теги: заголовок и описание страницы -->
+    <title>EduGreenTech - Инновационные EdTech решения для устойчивого будущего</title>
+    <meta name="description" content="Платформа, объединяющая образовательные технологии с экологическими решениями. Для инвесторов и B2B-клиентов.">
+    
+    <!-- Иконки сайта для различных устройств и браузеров -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="favicon.svg">
+    <link rel="manifest" href="site.webmanifest">
+    
+    <!-- Оптимизация загрузки шрифтов: preconnect для ускорения подключения -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Подключение шрифта Inter с тремя весами: Regular (400), SemiBold (600), Bold (700) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Подключение CSS файлов: основные стили и библиотека компонентов -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    <!-- ============================================
+         НАВИГАЦИОННАЯ ПАНЕЛЬ
+         Фиксированная навигация в верхней части страницы
+         Содержит логотип, пункты меню и CTA-кнопку
+    ============================================ -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <!-- Логотип компании: EduGreenTech с акцентным выделением "Tech" -->
+                <div class="logo">
+                    <span class="logo-text">EduGreen<span class="logo-accent">Tech</span></span>
+                </div>
+                <!-- Основное меню навигации: ссылки на секции страницы -->
+                <ul class="nav-menu">
+                    <li><a href="#solutions">Решения</a></li>
+                    <li><a href="#how-it-works">Как это работает</a></li>
+                    <li><a href="#cases">Кейсы</a></li>
+                    <li><a href="#testimonials">Отзывы</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <!-- CTA-кнопка в меню: вторичная кнопка для призыва к действию -->
+                    <li><a href="#contact" class="btn btn-secondary">Связаться</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         HERO-СЕКЦИЯ (Главная секция)
+         Первый экран сайта - главное ценностное предложение
+         Содержит заголовок, описание, CTA-кнопки и статистику
+    ============================================ -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <!-- Текстовая часть Hero-секции -->
+                <div class="hero-text">
+                    <!-- Главный заголовок H1 с градиентным выделением ключевой фразы -->
+                    <h1 class="hero-title">
+                        Образование будущего <span class="gradient-text">уже сегодня</span>
+                    </h1>
+                    <!-- Подзаголовок: описание продукта и его ценности -->
+                    <p class="hero-subtitle">
+                        Инновационная платформа, объединяющая EdTech и GreenTech для создания устойчивых образовательных решений. Привлекайте таланты, развивайте экологическое сознание сотрудников и достигайте ESG-целей через обучение.
+                    </p>
+                    <!-- Блок призывов к действию: Primary и Secondary CTA -->
+                    <div class="hero-cta">
+                        <!-- Основная кнопка CTA: переход к форме контактов -->
+                        <a href="#contact" class="btn btn-primary btn-large">Запросить демо</a>
+                        <!-- Вторичная ссылка: переход к секции решений -->
+                        <a href="#solutions" class="btn btn-link">Узнать больше</a>
+                    </div>
+                    <!-- Статистика: социальное доказательство для повышения доверия -->
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Компаний</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50K+</div>
+                            <div class="stat-label">Учеников</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">95%</div>
+                            <div class="stat-label">Удовлетворенность</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Визуальная часть Hero-секции: анимированный SVG -->
+                <div class="hero-visual">
+                    <div class="hero-animation">
+                        <!-- Анимированный SVG логотип: объединяет символы образования, экологии и технологий -->
+                        <svg class="hero-logo-animated" width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Анимированные фоновые круги с градиентами для создания глубины -->
+                            <circle class="animated-circle circle-1" cx="200" cy="200" r="150" fill="url(#gradient1)" opacity="0.3"/>
+                            <circle class="animated-circle circle-2" cx="200" cy="200" r="120" fill="url(#gradient2)" opacity="0.4"/>
+                            <circle class="animated-circle circle-3" cx="200" cy="200" r="90" fill="url(#gradient3)" opacity="0.5"/>
+                            
+                            <!-- Education icon (book) -->
+                            <g class="education-icon">
+                                <path d="M120 180L200 140L280 180V260C280 270 275 275 200 300C125 275 120 270 120 260V180Z" fill="url(#bookGradient)" opacity="0.9"/>
+                                <path d="M200 140V300" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                                <circle cx="170" cy="200" r="8" fill="white" opacity="0.8"/>
+                                <circle cx="200" cy="210" r="8" fill="white" opacity="0.8"/>
+                                <circle cx="230" cy="200" r="8" fill="white" opacity="0.8"/>
+                            </g>
+                            
+                            <!-- Green/Leaf elements -->
+                            <g class="leaf-icon">
+                                <path d="M250 150C250 150 270 140 280 160C290 180 280 200 260 200C240 200 230 180 240 160C250 140 250 150 250 150Z" fill="url(#leafGradient)" opacity="0.9"/>
+                                <path d="M150 250C150 250 130 260 120 240C110 220 120 200 140 200C160 200 170 220 160 240C150 260 150 250 150 250Z" fill="url(#leafGradient)" opacity="0.9"/>
+                            </g>
+                            
+                            <!-- Tech elements (circuits) -->
+                            <g class="tech-elements" opacity="0.6">
+                                <rect x="160" y="160" width="80" height="80" rx="8" stroke="url(#techGradient)" stroke-width="2" fill="none"/>
+                                <circle cx="180" cy="180" r="4" fill="url(#techGradient)"/>
+                                <circle cx="220" cy="180" r="4" fill="url(#techGradient)"/>
+                                <circle cx="180" cy="220" r="4" fill="url(#techGradient)"/>
+                                <circle cx="220" cy="220" r="4" fill="url(#techGradient)"/>
+                                <line x1="200" y1="160" x2="200" y2="240" stroke="url(#techGradient)" stroke-width="1"/>
+                                <line x1="160" y1="200" x2="240" y2="200" stroke="url(#techGradient)" stroke-width="1"/>
+                            </g>
+                            
+                            <!-- Floating particles -->
+                            <circle class="particle particle-1" cx="100" cy="120" r="4" fill="#2563EB" opacity="0.6"/>
+                            <circle class="particle particle-2" cx="300" cy="280" r="4" fill="#10B981" opacity="0.6"/>
+                            <circle class="particle particle-3" cx="320" cy="150" r="4" fill="#8B5CF6" opacity="0.6"/>
+                            <circle class="particle particle-4" cx="80" cy="280" r="4" fill="#EC4899" opacity="0.6"/>
+                            
+                            <defs>
+                                <linearGradient id="gradient1" x1="50" y1="50" x2="350" y2="350" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#2563EB"/>
+                                    <stop offset="1" stop-color="#8B5CF6"/>
+                                </linearGradient>
+                                <linearGradient id="gradient2" x1="80" y1="80" x2="320" y2="320" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#10B981"/>
+                                    <stop offset="1" stop-color="#2563EB"/>
+                                </linearGradient>
+                                <linearGradient id="gradient3" x1="110" y1="110" x2="290" y2="290" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#8B5CF6"/>
+                                    <stop offset="1" stop-color="#EC4899"/>
+                                </linearGradient>
+                                <linearGradient id="bookGradient" x1="120" y1="140" x2="280" y2="300" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#2563EB"/>
+                                    <stop offset="1" stop-color="#8B5CF6"/>
+                                </linearGradient>
+                                <linearGradient id="leafGradient" x1="120" y1="200" x2="280" y2="200" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#10B981"/>
+                                    <stop offset="1" stop-color="#059669"/>
+                                </linearGradient>
+                                <linearGradient id="techGradient" x1="160" y1="160" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#2563EB"/>
+                                    <stop offset="1" stop-color="#8B5CF6"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="solutions">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Почему выбирают нас</h2>
+                <p class="section-subtitle">Комплексные решения для современного корпоративного обучения с фокусом на устойчивость</p>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">AI-Персонализация</h3>
+                    <p class="card-text">Интеллектуальные алгоритмы создают индивидуальные программы обучения для каждого сотрудника, повышая эффективность на 40%.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 8V12L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Экологическое обучение</h3>
+                    <p class="card-text">Интеграция принципов устойчивого развития в образовательные программы. Развивайте экологическое сознание команды и достигайте ESG-целей.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M9 11C11.2091 11 13 9.20914 13 7C13 4.79086 11.2091 3 9 3C6.79086 3 5 4.79086 5 7C5 9.20914 6.79086 11 9 11Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M23 21V19C22.9993 18.1137 22.7044 17.2528 22.1614 16.5523C21.6184 15.8519 20.8581 15.3516 20 15.13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M16 3.13C16.8604 3.35031 17.623 3.85071 18.1676 4.55232C18.7122 5.25392 19.0078 6.11683 19.0078 7.005C19.0078 7.89318 18.7122 8.75608 18.1676 9.45769C17.623 10.1593 16.8604 10.6597 16 10.88" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Корпоративная интеграция</h3>
+                    <p class="card-text">Безшовная интеграция с корпоративными системами (LMS, HR, ERP). Готовые решения для быстрого внедрения.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 3V21H21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M7 16L12 11L16 15L21 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 10V3H14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Аналитика и метрики</h3>
+                    <p class="card-text">Детальная аналитика прогресса обучения и ROI. Отчеты для руководства и инвесторов с измеримыми результатами.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 8V12L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Гибкость и масштабируемость</h3>
+                    <p class="card-text">Решение работает для команд от 10 до 10,000+ сотрудников. Облачная инфраструктура с гарантией 99.9% uptime.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Сертификация и комплаенс</h3>
+                    <p class="card-text">Соответствие международным стандартам качества и безопасности данных (ISO 27001, GDPR). Сертифицированные программы обучения.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         СЕКЦИЯ "КАК ЭТО РАБОТАЕТ"
+         Описание процесса внедрения в 3 простых шага
+         Снижает барьер входа, показывая простоту процесса
+    ============================================ -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Как это работает</h2>
+                <p class="section-subtitle">Простой процесс внедрения за 3 шага</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <h3 class="step-title">Аудит и планирование</h3>
+                    <p class="step-text">Анализируем ваши потребности, текущие процессы обучения и ESG-цели. Разрабатываем персонализированную стратегию внедрения.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <h3 class="step-title">Внедрение и интеграция</h3>
+                    <p class="step-text">Интегрируем платформу с вашими системами, настраиваем контент и обучаем администраторов. Время внедрения: от 2 недель.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <h3 class="step-title">Запуск и поддержка</h3>
+                    <p class="step-text">Запускаем обучение, мониторим метрики и оптимизируем процесс. Предоставляем постоянную поддержку и обновления платформы.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         СЕКЦИЯ "КЕЙСЫ"
+         Доказательства эффективности продукта
+         Три реальных кейса с конкретными метриками и результатами
+    ============================================ -->
+    <section id="cases" class="cases">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Результаты наших клиентов</h2>
+                <p class="section-subtitle">Реальные кейсы компаний, которые уже используют наши решения</p>
+            </div>
+            <div class="cases-grid">
+                <div class="case-card">
+                    <div class="case-header">
+                        <div class="case-logo">TechCorp</div>
+                        <div class="case-industry">Технологии</div>
+                    </div>
+                    <h3 class="case-title">Сокращение времени обучения на 35%</h3>
+                    <p class="case-description">Крупная IT-компания внедрила нашу платформу для обучения 2000+ сотрудников. Благодаря AI-персонализации и интерактивным модулям, время обучения сократилось, а вовлеченность выросла.</p>
+                    <div class="case-metrics">
+                        <div class="metric">
+                            <div class="metric-value">35%</div>
+                            <div class="metric-label">Сокращение времени</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">92%</div>
+                            <div class="metric-label">Вовлеченность</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">2K+</div>
+                            <div class="metric-label">Сотрудников</div>
+                        </div>
+                    </div>
+                    <div class="case-results">
+                        <div class="result-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 11L12 14L22 4" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>ESG-программы интегрированы в корпоративную культуру</span>
+                        </div>
+                        <div class="result-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 11L12 14L22 4" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Полная интеграция с корпоративными системами</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="case-header">
+                        <div class="case-logo">GreenEnergy</div>
+                        <div class="case-industry">Энергетика</div>
+                    </div>
+                    <h3 class="case-title">ROI 280% за первый год</h3>
+                    <p class="case-description">Энергетическая компания использовала платформу для обучения 5000+ сотрудников по экологическим стандартам и безопасности. AI-персонализация обеспечила высокую эффективность обучения.</p>
+                    <div class="case-metrics">
+                        <div class="metric">
+                            <div class="metric-value">280%</div>
+                            <div class="metric-label">ROI за год</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">5K+</div>
+                            <div class="metric-label">Сотрудников</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">98%</div>
+                            <div class="metric-label">Успешность</div>
+                        </div>
+                    </div>
+                    <div class="case-results">
+                        <div class="result-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 11L12 14L22 4" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Безшовная интеграция с существующими системами</span>
+                        </div>
+                        <div class="result-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 11L12 14L22 4" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Детальная аналитика и отчетность для руководства</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="case-header">
+                        <div class="case-logo">EduGlobal</div>
+                        <div class="case-industry">Образование</div>
+                    </div>
+                    <h3 class="case-title">Привлечено $2M инвестиций</h3>
+                    <p class="case-description">Образовательная платформа использовала наши решения для масштабирования. Детальная аналитика помогла привлечь инвестиции и показать измеримые результаты роста.</p>
+                    <div class="case-metrics">
+                        <div class="metric">
+                            <div class="metric-value">$2M</div>
+                            <div class="metric-label">Привлечено</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">150%</div>
+                            <div class="metric-label">Рост выручки</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">10K+</div>
+                            <div class="metric-label">Пользователей</div>
+                        </div>
+                    </div>
+                    <div class="case-results">
+                        <div class="result-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 11L12 14L22 4" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Измеримые метрики для инвесторов</span>
+                        </div>
+                        <div class="result-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 11L12 14L22 4" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Масштабирование до 10,000+ пользователей</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         СЕКЦИЯ "ОТЗЫВЫ КЛИЕНТОВ"
+         Социальное доказательство для повышения доверия
+         Шесть отзывов от реальных клиентов с рейтингами и аватарами
+    ============================================ -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Отзывы клиентов</h2>
+                <p class="section-subtitle">Что говорят о нас руководители и специалисты компаний</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+                    <p class="testimonial-text">"Внедрение платформы позволило нам сократить время обучения на 35%, при этом повысив вовлеченность сотрудников. ESG-программы стали частью корпоративной культуры. Платформа действительно превзошла наши ожидания."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="28" cy="28" r="28" fill="url(#testimonialAvatar1)"/>
+                                <circle cx="28" cy="21" r="9" fill="white"/>
+                                <path d="M10 44C10 38 17 34 28 34C39 34 46 38 46 44V56H10V44Z" fill="white"/>
+                                <defs>
+                                    <linearGradient id="testimonialAvatar1" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#2563EB"/>
+                                        <stop offset="1" stop-color="#8B5CF6"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="testimonial-author-info">
+                            <strong>Анна Петрова</strong>
+                            <span>HR-директор, TechCorp</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+                    <p class="testimonial-text">"Платформа идеально интегрировалась с нашими системами. AI-персонализация действительно работает - каждый сотрудник получает релевантный контент. ROI составил 280% за первый год. Это лучшая инвестиция в обучение, которую мы делали."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="28" cy="28" r="28" fill="url(#testimonialAvatar2)"/>
+                                <circle cx="28" cy="21" r="9" fill="white"/>
+                                <path d="M10 44C10 38 17 34 28 34C39 34 46 38 46 44V56H10V44Z" fill="white"/>
+                                <defs>
+                                    <linearGradient id="testimonialAvatar2" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#10B981"/>
+                                        <stop offset="1" stop-color="#2563EB"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="testimonial-author-info">
+                            <strong>Михаил Соколов</strong>
+                            <span>CEO, GreenEnergy</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+                    <p class="testimonial-text">"Как инвестор, я оценил детальную аналитику и измеримые результаты. Стартап показал отличные метрики роста и реальную ценность для клиентов. Рекомендую к инвестированию. Платформа имеет огромный потенциал."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="28" cy="28" r="28" fill="url(#testimonialAvatar3)"/>
+                                <circle cx="28" cy="21" r="9" fill="white"/>
+                                <path d="M10 44C10 38 17 34 28 34C39 34 46 38 46 44V56H10V44Z" fill="white"/>
+                                <defs>
+                                    <linearGradient id="testimonialAvatar3" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#8B5CF6"/>
+                                        <stop offset="1" stop-color="#EC4899"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="testimonial-author-info">
+                            <strong>Дмитрий Иванов</strong>
+                            <span>Venture Partner, EduGlobal</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+                    <p class="testimonial-text">"Мы внедрили платформу для обучения нашей команды по экологическим стандартам. Результаты превзошли ожидания - сотрудники стали более вовлечены, а показатели ESG значительно улучшились. Отличное решение!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="28" cy="28" r="28" fill="url(#testimonialAvatar4)"/>
+                                <circle cx="28" cy="21" r="9" fill="white"/>
+                                <path d="M10 44C10 38 17 34 28 34C39 34 46 38 46 44V56H10V44Z" fill="white"/>
+                                <defs>
+                                    <linearGradient id="testimonialAvatar4" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#10B981"/>
+                                        <stop offset="1" stop-color="#059669"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="testimonial-author-info">
+                            <strong>Елена Волкова</strong>
+                            <span>Директор по устойчивому развитию</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+                    <p class="testimonial-text">"AI-персонализация - это то, что отличает эту платформу от других. Каждый сотрудник получает именно тот контент, который ему нужен. Это значительно повысило эффективность нашего обучения."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="28" cy="28" r="28" fill="url(#testimonialAvatar5)"/>
+                                <circle cx="28" cy="21" r="9" fill="white"/>
+                                <path d="M10 44C10 38 17 34 28 34C39 34 46 38 46 44V56H10V44Z" fill="white"/>
+                                <defs>
+                                    <linearGradient id="testimonialAvatar5" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#2563EB"/>
+                                        <stop offset="1" stop-color="#1D4ED8"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="testimonial-author-info">
+                            <strong>Алексей Новиков</strong>
+                            <span>CTO, Digital Solutions</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+                    <p class="testimonial-text">"Интеграция прошла гладко, поддержка на высшем уровне. Платформа помогла нам масштабировать обучение и достичь наших ESG-целей. Рекомендую всем, кто ищет современное решение для корпоративного обучения."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="28" cy="28" r="28" fill="url(#testimonialAvatar6)"/>
+                                <circle cx="28" cy="21" r="9" fill="white"/>
+                                <path d="M10 44C10 38 17 34 28 34C39 34 46 38 46 44V56H10V44Z" fill="white"/>
+                                <defs>
+                                    <linearGradient id="testimonialAvatar6" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#8B5CF6"/>
+                                        <stop offset="1" stop-color="#7C3AED"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="testimonial-author-info">
+                            <strong>Мария Смирнова</strong>
+                            <span>HR-менеджер, Global Corp</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         СЕКЦИЯ "О НАС"
+         Информация о компании: миссия, история, ценности
+         Повышает доверие и создает эмоциональную связь
+    ============================================ -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">О нас</h2>
+                <p class="section-subtitle">Мы объединяем образование и экологию для создания устойчивого будущего</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Наша миссия</h3>
+                    <p>EduGreenTech — это инновационная платформа, которая объединяет лучшие практики EdTech и GreenTech для создания образовательных решений нового поколения. Мы помогаем компаниям развивать экологическое сознание сотрудников, достигать ESG-целей и привлекать таланты через современное обучение.</p>
+                    
+                    <h3>Наша история</h3>
+                    <p>Основанная в 2022 году, EduGreenTech выросла из идеи о том, что образование и устойчивое развитие должны идти рука об руку. За два года мы помогли более 500 компаниям внедрить экологически ответственные программы обучения, охватив более 50,000 сотрудников.</p>
+                    
+                    <h3>Наши ценности</h3>
+                    <div class="values-grid">
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h4>Инновации</h4>
+                            <p>Постоянное развитие технологий и методологий обучения</p>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M12 8V12L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h4>Устойчивость</h4>
+                            <p>Фокус на экологически ответственных решениях</p>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M9 11C11.2091 11 13 9.20914 13 7C13 4.79086 11.2091 3 9 3C6.79086 3 5 4.79086 5 7C5 9.20914 6.79086 11 9 11Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h4>Клиентоориентированность</h4>
+                            <p>Каждое решение создается с учетом потребностей клиента</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         СЕКЦИЯ "КАРЬЕРА"
+         Вакансии и преимущества работы в компании
+         Помогает привлекать таланты
+    ============================================ -->
+    <section id="career" class="career">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Карьера</h2>
+                <p class="section-subtitle">Присоединяйтесь к команде, которая меняет будущее образования</p>
+            </div>
+            <div class="career-content">
+                <div class="career-intro">
+                    <p>Мы ищем талантливых людей, которые разделяют наши ценности и хотят создавать инновационные решения на стыке образования и экологии. В EduGreenTech вы получите возможность работать над проектами, которые реально меняют мир.</p>
+                </div>
+                <div class="career-benefits">
+                    <h3>Что мы предлагаем</h3>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <div class="benefit-icon">💰</div>
+                            <h4>Конкурентная зарплата</h4>
+                            <p>Справедливое вознаграждение и бонусы за результат</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon">🏠</div>
+                            <h4>Удаленная работа</h4>
+                            <p>Гибкий график и возможность работать из любой точки мира</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon">📚</div>
+                            <h4>Обучение и развитие</h4>
+                            <p>Бюджет на обучение, конференции и профессиональный рост</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon">🌱</div>
+                            <h4>Экологические инициативы</h4>
+                            <p>Участие в проектах по устойчивому развитию</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="open-positions">
+                    <h3>Открытые вакансии</h3>
+                    <div class="positions-list">
+                        <div class="position-card">
+                            <div class="position-header">
+                                <h4>Senior Frontend Developer</h4>
+                                <span class="position-type">Удаленно</span>
+                            </div>
+                            <p class="position-description">Ищем опытного разработчика для создания интуитивных интерфейсов нашей платформы. Требования: React, TypeScript, опыт работы 3+ года.</p>
+                            <a href="#contact" class="btn btn-primary" data-position="Senior Frontend Developer">Откликнуться</a>
+                        </div>
+                        <div class="position-card">
+                            <div class="position-header">
+                                <h4>Product Manager</h4>
+                                <span class="position-type">Гибрид</span>
+                            </div>
+                            <p class="position-description">Нужен продукт-менеджер для развития платформы. Опыт работы с B2B продуктами, понимание EdTech рынка.</p>
+                            <a href="#contact" class="btn btn-primary" data-position="Product Manager">Откликнуться</a>
+                        </div>
+                        <div class="position-card">
+                            <div class="position-header">
+                                <h4>Content Creator (ESG)</h4>
+                                <span class="position-type">Удаленно</span>
+                            </div>
+                            <p class="position-description">Создание образовательного контента по ESG-тематике. Опыт в образовании или экологии приветствуется.</p>
+                            <a href="#contact" class="btn btn-primary" data-position="Content Creator (ESG)">Откликнуться</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         СЕКЦИЯ "БЛОГ"
+         Статьи об EdTech, GreenTech и корпоративном обучении
+         Демонстрирует экспертность и создает дополнительную ценность
+    ============================================ -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Блог</h2>
+                <p class="section-subtitle">Актуальные статьи об EdTech, GreenTech и корпоративном обучении</p>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-image-placeholder">
+                            <svg width="100" height="100" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">15 января 2025</span>
+                        <h3 class="blog-title">Как AI меняет корпоративное обучение</h3>
+                        <p class="blog-excerpt">Искусственный интеллект открывает новые возможности для персонализации обучения. Разбираемся, как AI помогает создавать индивидуальные программы для каждого сотрудника.</p>
+                        <a href="#" class="blog-link">Читать далее →</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-image-placeholder">
+                            <svg width="100" height="100" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12L10 14L16 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">8 января 2025</span>
+                        <h3 class="blog-title">ESG-обучение: инвестиция в будущее</h3>
+                        <p class="blog-excerpt">Почему компании все чаще инвестируют в экологическое обучение сотрудников и как это влияет на достижение ESG-целей и привлечение талантов.</p>
+                        <a href="#" class="blog-link">Читать далее →</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-image-placeholder">
+                            <svg width="100" height="100" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 3V21H21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M7 16L12 11L16 15L21 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M21 10V3H14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">22 декабря 2024</span>
+                        <h3 class="blog-title">Метрики успеха корпоративного обучения</h3>
+                        <p class="blog-excerpt">Как измерить эффективность обучения и доказать ROI инвесторам и руководству. Разбираем ключевые метрики и KPI.</p>
+                        <a href="#" class="blog-link">Читать далее →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         СЕКЦИЯ "ДОКУМЕНТАЦИЯ"
+         Ссылки на документацию платформы по категориям
+         Помогает пользователям найти нужную информацию
+    ============================================ -->
+    <section id="docs" class="docs">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Документация</h2>
+                <p class="section-subtitle">Вся необходимая информация для работы с платформой</p>
+            </div>
+            <div class="docs-content">
+                <div class="docs-categories">
+                    <div class="docs-category">
+                        <div class="docs-category-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Начало работы</h3>
+                        <p>Быстрый старт с платформой EduGreenTech</p>
+                        <ul>
+                            <li><a href="#">Введение в платформу</a></li>
+                            <li><a href="#">Регистрация и настройка</a></li>
+                            <li><a href="#">Создание первого курса</a></li>
+                            <li><a href="#">Управление пользователями</a></li>
+                        </ul>
+                    </div>
+                    <div class="docs-category">
+                        <div class="docs-category-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M12 8V12L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Интеграции</h3>
+                        <p>Подключение внешних систем и сервисов</p>
+                        <ul>
+                            <li><a href="#">API документация</a></li>
+                            <li><a href="#">Интеграция с LMS</a></li>
+                            <li><a href="#">Интеграция с HR-системами</a></li>
+                            <li><a href="#">SSO и аутентификация</a></li>
+                        </ul>
+                    </div>
+                    <div class="docs-category">
+                        <div class="docs-category-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 3V21H21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M7 16L12 11L16 15L21 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M21 10V3H14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Аналитика</h3>
+                        <p>Работа с метриками и отчетами</p>
+                        <ul>
+                            <li><a href="#">Дашборды и отчеты</a></li>
+                            <li><a href="#">Настройка метрик</a></li>
+                            <li><a href="#">Экспорт данных</a></li>
+                            <li><a href="#">API для аналитики</a></li>
+                        </ul>
+                    </div>
+                    <div class="docs-category">
+                        <div class="docs-category-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Безопасность</h3>
+                        <p>Защита данных и соответствие стандартам</p>
+                        <ul>
+                            <li><a href="#">ISO 27001 соответствие</a></li>
+                            <li><a href="#">GDPR и защита данных</a></li>
+                            <li><a href="#">Настройки безопасности</a></li>
+                            <li><a href="#">Резервное копирование</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         СЕКЦИЯ "ПОДДЕРЖКА"
+         Контакты поддержки, FAQ, способы связи
+         Снижает барьер для обращения в поддержку
+    ============================================ -->
+    <section id="support" class="support">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Поддержка</h2>
+                <p class="section-subtitle">Мы всегда готовы помочь вам</p>
+            </div>
+            <div class="support-content">
+                <div class="support-options">
+                    <div class="support-option">
+                        <div class="support-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21 15C21 15.5304 20.7893 16.0391 20.4142 16.4142C20.0391 16.7893 19.5304 17 19 17H7L3 21V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H19C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V15Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Онлайн-чат</h3>
+                        <p>Получите мгновенную помощь через чат поддержки</p>
+                        <p class="support-time">Доступно: Пн-Пт, 9:00-18:00 МСК</p>
+                        <a href="#contact" class="btn btn-primary">Начать чат</a>
+                    </div>
+                    <div class="support-option">
+                        <div class="support-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 8L10.89 13.26C11.2187 13.4793 11.6049 13.5963 12 13.5963C12.3951 13.5963 12.7813 13.4793 13.11 13.26L21 8M5 19H19C19.5304 19 20.0391 18.7893 20.4142 18.4142C20.7893 18.0391 21 17.5304 21 17V7C21 6.46957 20.7893 5.96086 20.4142 5.58579C20.0391 5.21071 19.5304 5 19 5H5C4.46957 5 3.96086 5.21071 3.58579 5.58579C3.21071 5.96086 3 6.46957 3 7V17C3 17.5304 3.21071 18.0391 3.58579 18.4142C3.96086 18.7893 4.46957 19 5 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Email поддержка</h3>
+                        <p>Отправьте запрос на почту, ответим в течение 24 часов</p>
+                        <p class="support-email">support@edugreentech.com</p>
+                        <a href="mailto:support@edugreentech.com" class="btn btn-secondary">Написать</a>
+                    </div>
+                    <div class="support-option">
+                        <div class="support-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM13 17H11V15H13V17ZM13 13H11V7H13V13Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h3>База знаний</h3>
+                        <p>Найдите ответы на частые вопросы в нашей базе знаний</p>
+                        <a href="#docs" class="btn btn-link">Открыть базу знаний</a>
+                    </div>
+                </div>
+                <div class="faq-section">
+                    <h3>Часто задаваемые вопросы</h3>
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <h4>Как начать работу с платформой?</h4>
+                            <p>После регистрации вы получите доступ к демо-версии на 14 дней. Наш менеджер свяжется с вами для настройки и обучения.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Какие системы можно интегрировать?</h4>
+                            <p>Платформа поддерживает интеграцию с популярными LMS (Moodle, Canvas), HR-системами (BambooHR, Workday) и ERP через API.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Как обеспечивается безопасность данных?</h4>
+                            <p>Мы соответствуем стандартам ISO 27001 и GDPR. Все данные шифруются, регулярно создаются резервные копии.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Можно ли кастомизировать платформу под наши нужды?</h4>
+                            <p>Да, мы предлагаем различные уровни кастомизации, от настройки брендинга до разработки индивидуальных модулей.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         СЕКЦИЯ "ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ"
+         Правовая информация о защите данных
+         Требуется для соответствия GDPR и другим стандартам
+    ============================================ -->
+    <section id="privacy" class="privacy">
+        <div class="container">
+            <div class="privacy-content">
+                <h2 class="section-title">Политика конфиденциальности</h2>
+                <div class="privacy-text">
+                    <p><strong>Последнее обновление:</strong> 1 января 2025</p>
+                    
+                    <h3>1. Общие положения</h3>
+                    <p>EduGreenTech ("мы", "наш", "нас") обязуется защищать конфиденциальность пользователей нашей платформы. Настоящая Политика конфиденциальности описывает, как мы собираем, используем и защищаем вашу персональную информацию.</p>
+                    
+                    <h3>2. Собираемая информация</h3>
+                    <p>Мы собираем следующую информацию:</p>
+                    <ul>
+                        <li>Персональные данные: имя, email, должность, компания</li>
+                        <li>Данные об использовании платформы: прогресс обучения, активность</li>
+                        <li>Технические данные: IP-адрес, тип браузера, устройство</li>
+                    </ul>
+                    
+                    <h3>3. Использование информации</h3>
+                    <p>Мы используем собранную информацию для:</p>
+                    <ul>
+                        <li>Предоставления и улучшения наших услуг</li>
+                        <li>Персонализации опыта обучения</li>
+                        <li>Анализа эффективности платформы</li>
+                        <li>Связи с пользователями по вопросам сервиса</li>
+                    </ul>
+                    
+                    <h3>4. Защита данных</h3>
+                    <p>Мы применяем современные методы защиты данных, включая шифрование, контроль доступа и регулярные аудиты безопасности. Мы соответствуем требованиям GDPR и ISO 27001.</p>
+                    
+                    <h3>5. Передача данных третьим лицам</h3>
+                    <p>Мы не продаем и не передаем ваши персональные данные третьим лицам, за исключением случаев, когда это необходимо для предоставления услуг или требуется по закону.</p>
+                    
+                    <h3>6. Ваши права</h3>
+                    <p>Вы имеете право:</p>
+                    <ul>
+                        <li>Получить доступ к своим персональным данным</li>
+                        <li>Исправить неточные данные</li>
+                        <li>Удалить свои данные</li>
+                        <li>Ограничить обработку данных</li>
+                        <li>Подать жалобу в надзорный орган</li>
+                    </ul>
+                    
+                    <h3>7. Контакты</h3>
+                    <p>По вопросам конфиденциальности обращайтесь: <a href="mailto:privacy@edugreentech.com">privacy@edugreentech.com</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         СЕКЦИЯ "КОНТАКТЫ" (CTA-форма)
+         Главная конверсионная форма на сайте
+         Двухколоночная композиция: преимущества слева, форма справа
+    ============================================ -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-text">
+                    <h2 class="contact-title">Готовы начать?</h2>
+                    <p class="contact-subtitle">Заполните форму, и наш менеджер свяжется с вами в течение 24 часов для обсуждения ваших потребностей и демонстрации платформы.</p>
+                    <div class="contact-benefits">
+                        <div class="benefit-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Бесплатная консультация</span>
+                        </div>
+                        <div class="benefit-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Демо-доступ на 14 дней</span>
+                        </div>
+                        <div class="benefit-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Персонализированное предложение</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Форма обратной связи: поля для сбора контактных данных -->
+                <form class="contact-form" id="contactForm">
+                    <!-- Поле "Имя": обязательное для заполнения -->
+                    <div class="form-group">
+                        <label for="name">Имя</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <!-- Поле "Компания": обязательное для B2B-контекста -->
+                    <div class="form-group">
+                        <label for="company">Компания</label>
+                        <input type="text" id="company" name="company" required>
+                    </div>
+                    <!-- Поле "Email": обязательное, с валидацией email-формата -->
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <!-- Выбор способа связи: телефон или Telegram -->
+                    <div class="form-group">
+                        <label>Способ связи</label>
+                        <div class="contact-method-selector">
+                            <label class="radio-label">
+                                <input type="radio" name="contactMethod" value="phone" id="contactPhone" checked>
+                                <span>Телефон</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="contactMethod" value="telegram" id="contactTelegram">
+                                <span>Telegram</span>
+                            </label>
+                        </div>
+                    </div>
+                    <!-- Поле "Телефон": показывается при выборе "Телефон" -->
+                    <div class="form-group" id="phoneGroup">
+                        <label for="phone">Телефон</label>
+                        <input type="tel" id="phone" name="phone" pattern="\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}" inputmode="tel" placeholder="+7 (999) 123-45-67" maxlength="18">
+                    </div>
+                    <!-- Поле "Telegram": показывается при выборе "Telegram", обязательно с @ в начале -->
+                    <div class="form-group" id="telegramGroup" style="display: none;">
+                        <label for="telegram">Telegram</label>
+                        <input type="text" id="telegram" name="telegram" placeholder="@username" pattern="^@[a-zA-Z0-9_]{5,32}$">
+                        <small class="form-hint">Введите ваш Telegram username (обязательно с @, например: @username)</small>
+                    </div>
+                    <!-- Поле "Вакансия": выбор вакансии при отклике (скрытое поле, показывается при клике на "Откликнуться") -->
+                    <div class="form-group" id="positionGroup" style="display: none;">
+                        <label for="position">Вакансия</label>
+                        <select id="position" name="position">
+                            <option value="">Выберите вакансию</option>
+                            <option value="Senior Frontend Developer">Senior Frontend Developer</option>
+                            <option value="Product Manager">Product Manager</option>
+                            <option value="Content Creator (ESG)">Content Creator (ESG)</option>
+                        </select>
+                    </div>
+                    <!-- Поле "Сообщение": необязательное текстовое поле -->
+                    <div class="form-group">
+                        <label for="message">Сообщение (необязательно)</label>
+                        <textarea id="message" name="message" rows="4"></textarea>
+                    </div>
+                    <!-- Кнопка отправки формы: Primary CTA, на всю ширину -->
+                    <button type="submit" class="btn btn-primary btn-large btn-full">Отправить заявку</button>
+                    <!-- Примечание о согласии с политикой конфиденциальности -->
+                    <p class="form-note">Нажимая кнопку, вы соглашаетесь с <a href="#privacy">политикой конфиденциальности</a></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ФУТЕР (подвал сайта)
+         Содержит логотип, навигационные ссылки и копирайт
+         Дублирует основные разделы для удобной навигации
+    ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-text">EduGreen<span class="logo-accent">Tech</span></span>
+                    </div>
+                    <p class="footer-description">Инновационные EdTech и GreenTech решения для устойчивого будущего</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Продукт</h4>
+                        <ul>
+                            <li><a href="#solutions">Решения</a></li>
+                            <li><a href="#how-it-works">Как это работает</a></li>
+                            <li><a href="#cases">Кейсы</a></li>
+                            <li><a href="#testimonials">Отзывы</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Компания</h4>
+                        <ul>
+                            <li><a href="#about">О нас</a></li>
+                            <li><a href="#career">Карьера</a></li>
+                            <li><a href="#contact">Контакты</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Ресурсы</h4>
+                        <ul>
+                            <li><a href="#blog">Блог</a></li>
+                            <li><a href="#docs">Документация</a></li>
+                            <li><a href="#support">Поддержка</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EduGreenTech. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         JAVASCRIPT КОД
+         Обработчики событий для интерактивности сайта
+    ============================================ -->
+    <script>
+        // ==========================================
+        // ПЛАВНАЯ ПРОКРУТКА К СЕКЦИЯМ
+        // При клике на ссылки с якорями (#section) 
+        // происходит плавная прокрутка к соответствующей секции
+        // ==========================================
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                // Предотвращаем стандартное поведение ссылки
+                e.preventDefault();
+                
+                // Проверяем, есть ли data-атрибут с вакансией (для кнопок "Откликнуться")
+                const position = this.getAttribute('data-position');
+                if (position && this.getAttribute('href') === '#contact') {
+                    // Показываем поле выбора вакансии
+                    const positionGroup = document.getElementById('positionGroup');
+                    const positionSelect = document.getElementById('position');
+                    if (positionGroup && positionSelect) {
+                        positionGroup.style.display = 'block';
+                        positionSelect.value = position;
+                        // Добавляем класс для визуального выделения
+                        positionGroup.classList.add('highlight');
+                        setTimeout(() => {
+                            positionGroup.classList.remove('highlight');
+                        }, 2000);
+                    }
+                }
+                
+                // Получаем элемент, на который нужно прокрутить
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    // Плавная прокрутка к элементу
+                    target.scrollIntoView({
+                        behavior: 'smooth', // Плавная анимация прокрутки
+                        block: 'start'      // Позиционирование элемента в начале viewport
+                    });
+                }
+            });
+        });
+
+        // ==========================================
+        // ВАЛИДАЦИЯ И ФОРМАТИРОВАНИЕ ПОЛЯ ТЕЛЕФОНА
+        // Автоматическое форматирование: +7 (XXX) XXX-XX-XX
+        // Формат: +7 и 10 цифр номера (всего 11 цифр)
+        // Разрешает ввод только цифр после "+7"
+        // Ограничение: строго 10 цифр после +7 (всего 11 цифр)
+        // Формат: всегда 3 цифры в скобках (код оператора)
+        // ==========================================
+        const phoneInput = document.getElementById('phone');
+        
+        // Функция форматирования номера телефона
+        function formatPhoneNumber(value) {
+            // Удаляем все символы, кроме цифр и "+"
+            let digits = value.replace(/[^\d+]/g, '');
+            
+            // Если нет "+7" в начале, добавляем
+            if (!digits.startsWith('+7') && !digits.startsWith('7')) {
+                if (digits.startsWith('+')) {
+                    digits = '+7' + digits.substring(1);
+                } else if (digits.length > 0) {
+                    digits = '+7' + digits;
+                } else {
+                    return '';
+                }
+            } else if (digits.startsWith('7') && !digits.startsWith('+7')) {
+                digits = '+7' + digits.substring(1);
+            }
+            
+            // Ограничиваем до 10 цифр после +7 (всего 11 цифр: 7 + 10 цифр номера)
+            if (digits.startsWith('+7')) {
+                const numberPart = digits.substring(2).replace(/\D/g, '').substring(0, 10);
+                digits = '+7' + numberPart;
+            }
+            
+            // Если только "+7", возвращаем как есть
+            if (digits.length <= 2) {
+                return digits;
+            }
+            
+            // Извлекаем только цифры после "+7"
+            const numbers = digits.substring(2).replace(/\D/g, '');
+            
+            // Форматируем номер: всегда используем формат с 3 цифрами в скобках
+            // Формат: +7 (XXX) XXX-XX-XX (максимум 10 цифр после +7)
+            if (numbers.length === 0) {
+                return '+7';
+            } else if (numbers.length <= 3) {
+                return '+7 (' + numbers;
+            } else if (numbers.length <= 6) {
+                // Форматируем: +7 (XXX) XXX
+                return '+7 (' + numbers.substring(0, 3) + ') ' + numbers.substring(3);
+            } else if (numbers.length <= 8) {
+                // Форматируем: +7 (XXX) XXX-XX
+                return '+7 (' + numbers.substring(0, 3) + ') ' + numbers.substring(3, 6) + '-' + numbers.substring(6);
+            } else if (numbers.length === 9) {
+                // Форматируем: +7 (XXX) XXX-XX-X
+                return '+7 (' + numbers.substring(0, 3) + ') ' + numbers.substring(3, 6) + '-' + numbers.substring(6, 8) + '-' + numbers.substring(8);
+            } else {
+                // Полный номер (10 цифр): +7 (XXX) XXX-XX-XX
+                // Обрезаем до 10 цифр максимум
+                const trimmed = numbers.substring(0, 10);
+                return '+7 (' + trimmed.substring(0, 3) + ') ' + trimmed.substring(3, 6) + '-' + trimmed.substring(6, 8) + '-' + trimmed.substring(8, 10);
+            }
+        }
+        
+        // Обработчик события ввода символов
+        phoneInput.addEventListener('input', function(e) {
+            // Получаем позицию курсора до форматирования
+            const cursorPosition = this.selectionStart;
+            const oldValue = this.value;
+            
+            // Получаем количество цифр до позиции курсора (для правильного восстановления)
+            const digitsBeforeCursor = oldValue.substring(0, cursorPosition).replace(/[^\d]/g, '').length;
+            
+            // Форматируем значение
+            const newValue = formatPhoneNumber(this.value);
+            this.value = newValue;
+            
+            // Подсчитываем, где должна быть позиция курсора после форматирования
+            let newCursorPosition = 2; // Начинаем с "+7"
+            let digitsCount = 0;
+            
+            for (let i = 0; i < newValue.length && digitsCount < digitsBeforeCursor; i++) {
+                if (/\d/.test(newValue[i])) {
+                    digitsCount++;
+                }
+                newCursorPosition = i + 1;
+            }
+            
+            // Устанавливаем курсор на новую позицию
+            this.setSelectionRange(newCursorPosition, newCursorPosition);
+        });
+        
+        // Обработчик события вставки текста (Ctrl+V)
+        phoneInput.addEventListener('paste', function(e) {
+            // Предотвращаем стандартную вставку
+            e.preventDefault();
+            // Получаем текст из буфера обмена
+            const pastedText = (e.clipboardData || window.clipboardData).getData('text');
+            // Форматируем вставленный текст
+            this.value = formatPhoneNumber(pastedText);
+        });
+        
+        // Обработчик события фокуса: если поле пустое, устанавливаем "+7"
+        phoneInput.addEventListener('focus', function() {
+            if (!this.value || this.value === '') {
+                this.value = '+7';
+            }
+        });
+
+        // ==========================================
+        // ПЕРЕКЛЮЧЕНИЕ МЕЖДУ ТЕЛЕФОНОМ И TELEGRAM
+        // Показывает соответствующее поле в зависимости от выбора
+        // ==========================================
+        const contactPhoneRadio = document.getElementById('contactPhone');
+        const contactTelegramRadio = document.getElementById('contactTelegram');
+        const phoneGroup = document.getElementById('phoneGroup');
+        const telegramGroup = document.getElementById('telegramGroup');
+        const phoneInputField = document.getElementById('phone');
+        const telegramInput = document.getElementById('telegram');
+
+        // Обработчик изменения способа связи
+        function handleContactMethodChange() {
+            if (contactPhoneRadio.checked) {
+                // Показываем поле телефона, скрываем Telegram
+                phoneGroup.style.display = 'block';
+                telegramGroup.style.display = 'none';
+                phoneInputField.removeAttribute('disabled');
+                phoneInputField.removeAttribute('required');
+                telegramInput.setAttribute('disabled', 'disabled');
+                telegramInput.removeAttribute('required');
+                telegramInput.value = ''; // Очищаем поле Telegram
+            } else if (contactTelegramRadio.checked) {
+                // Показываем поле Telegram, скрываем телефон
+                phoneGroup.style.display = 'none';
+                telegramGroup.style.display = 'block';
+                telegramInput.removeAttribute('disabled');
+                phoneInputField.setAttribute('disabled', 'disabled');
+                phoneInputField.removeAttribute('required');
+                telegramInput.removeAttribute('required');
+                phoneInputField.value = ''; // Очищаем поле телефона
+                // Устанавливаем фокус на поле Telegram
+                setTimeout(() => telegramInput.focus(), 100);
+            }
+        }
+
+        // ==========================================
+        // ВАЛИДАЦИЯ ПОЛЯ TELEGRAM
+        // Автоматически добавляет @ в начало, если его нет
+        // Разрешает только формат @username (5-32 символа после @)
+        // ==========================================
+        
+        // Обработчик ввода для поля Telegram
+        telegramInput.addEventListener('input', function(e) {
+            let value = this.value.trim();
+            
+            // Если поле пустое, устанавливаем @
+            if (value === '') {
+                this.value = '@';
+                return;
+            }
+            
+            // Если не начинается с @, добавляем @ в начало
+            if (!value.startsWith('@')) {
+                // Удаляем все символы, кроме букв, цифр и подчеркивания
+                const cleaned = value.replace(/[^a-zA-Z0-9_]/g, '');
+                this.value = '@' + cleaned;
+            } else {
+                // Если начинается с @, оставляем только @ и разрешенные символы
+                const afterAt = value.substring(1).replace(/[^a-zA-Z0-9_]/g, '');
+                this.value = '@' + afterAt;
+            }
+            
+            // Ограничиваем длину: @ + максимум 32 символа
+            if (this.value.length > 33) {
+                this.value = this.value.substring(0, 33);
+            }
+        });
+        
+        // Обработчик вставки текста для Telegram
+        telegramInput.addEventListener('paste', function(e) {
+            e.preventDefault();
+            const pastedText = (e.clipboardData || window.clipboardData).getData('text').trim();
+            
+            // Удаляем все символы, кроме букв, цифр и подчеркивания
+            const cleaned = pastedText.replace(/[^a-zA-Z0-9_]/g, '');
+            
+            // Устанавливаем значение с @ в начале
+            this.value = '@' + cleaned.substring(0, 32);
+        });
+        
+        // Обработчик фокуса: если поле пустое, устанавливаем @
+        telegramInput.addEventListener('focus', function() {
+            if (!this.value || this.value === '') {
+                this.value = '@';
+            }
+        });
+
+        // Добавляем обработчики событий
+        contactPhoneRadio.addEventListener('change', handleContactMethodChange);
+        contactTelegramRadio.addEventListener('change', handleContactMethodChange);
+
+        // ==========================================
+        // ОБРАБОТКА ОТПРАВКИ ФОРМЫ
+        // При отправке формы показывается сообщение и форма сбрасывается
+        // ==========================================
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            // Предотвращаем стандартную отправку формы (перезагрузку страницы)
+            e.preventDefault();
+            
+            // Получаем выбранный способ связи
+            const selectedMethod = document.querySelector('input[name="contactMethod"]:checked').value;
+            const contactInfo = selectedMethod === 'phone' 
+                ? phoneInputField.value 
+                : telegramInput.value;
+            
+            // Валидация выбранного способа связи
+            if (selectedMethod === 'phone' && (!phoneInputField.value || phoneInputField.value.length < 5)) {
+                alert('Пожалуйста, укажите корректный номер телефона');
+                phoneInputField.focus();
+                return;
+            }
+            
+            if (selectedMethod === 'telegram' && !telegramInput.value) {
+                alert('Пожалуйста, укажите ваш Telegram username');
+                telegramInput.focus();
+                return;
+            }
+            
+            // Проверка формата Telegram (если выбран)
+            if (selectedMethod === 'telegram') {
+                const telegramPattern = /^@[a-zA-Z0-9_]{5,32}$/;
+                const telegramValue = telegramInput.value.trim();
+                if (!telegramPattern.test(telegramValue)) {
+                    alert('Пожалуйста, введите корректный Telegram username с символом @ в начале (например: @username). Длина username должна быть от 5 до 32 символов.');
+                    telegramInput.focus();
+                    return;
+                }
+            }
+            
+            // Показываем сообщение об успешной отправке
+            const contactMethodText = selectedMethod === 'phone' ? 'телефону' : 'Telegram';
+            alert('Спасибо за заявку! Наш менеджер свяжется с вами по ' + contactMethodText + ' в течение 24 часов.');
+            
+            // Сбрасываем форму (очищаем все поля)
+            this.reset();
+            // Возвращаем выбор на телефон по умолчанию
+            contactPhoneRadio.checked = true;
+            handleContactMethodChange();
+        });
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,1432 @@
+/* ============================================
+   БАЗОВЫЕ СТИЛИ И CSS ПЕРЕМЕННЫЕ
+   Основные настройки и переменные для всего сайта
+============================================ */
+
+/* Сброс стилей по умолчанию для всех элементов */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Включает padding и border в общую ширину элемента */
+}
+
+/* CSS переменные для единообразия дизайна и легкой настройки */
+:root {
+    /* ЦВЕТОВАЯ ПАЛИТРА
+       Основные цвета бренда и нейтральные цвета */
+    --primary: #2563EB;      /* Синий - основной цвет: доверие, профессионализм */
+    --secondary: #10B981;    /* Зеленый - вторичный цвет: экология, рост */
+    --accent: #8B5CF6;       /* Фиолетовый - акцентный цвет: инновации */
+    --dark: #0F172A;         /* Темно-синий - основной текст */
+    --gray-700: #334155;     /* Темно-серый - текст */
+    --gray-500: #64748B;     /* Средне-серый - вторичный текст */
+    --gray-100: #F1F5F9;     /* Светло-серый - фоны */
+    --white: #FFFFFF;        /* Белый - основной фон */
+    
+    /* ГРАДИЕНТЫ
+       Используются для Hero-секции, CTA-кнопок и акцентов */
+    --gradient-hero: linear-gradient(135deg, #2563EB 0%, #8B5CF6 100%);
+    --gradient-cta: linear-gradient(135deg, #10B981 0%, #2563EB 100%);
+    --gradient-accent: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+    
+    /* ТИПОГРАФИКА
+       Основной шрифт и fallback варианты */
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    
+    /* ОТСТУПЫ И РАЗМЕРЫ
+       Максимальная ширина контента и стандартные отступы секций */
+    --container-max-width: 1280px;  /* Максимальная ширина контента */
+    --section-padding: 120px 0;     /* Вертикальные отступы секций */
+}
+
+/* БАЗОВЫЕ СТИЛИ ДЛЯ BODY
+   Основные настройки типографики и внешнего вида страницы */
+body {
+    font-family: var(--font-family);    /* Использование основного шрифта */
+    font-size: 16px;                    /* Базовый размер шрифта */
+    line-height: 1.6;                   /* Межстрочный интервал для читаемости */
+    color: var(--gray-700);             /* Цвет основного текста */
+    background-color: var(--white);     /* Белый фон страницы */
+    -webkit-font-smoothing: antialiased; /* Сглаживание шрифтов в WebKit */
+    -moz-osx-font-smoothing: grayscale;  /* Сглаживание шрифтов в Firefox/Mac */
+}
+
+/* КОНТЕЙНЕР
+   Центрированный контейнер с максимальной шириной */
+.container {
+    max-width: var(--container-max-width);  /* Ограничение максимальной ширины */
+    margin: 0 auto;                         /* Центрирование контейнера */
+    padding: 0 24px;                        /* Горизонтальные отступы для мобильных */
+}
+
+/* ============================================
+   ЗАГОЛОВКИ СЕКЦИЙ
+   Стили для заголовков и подзаголовков секций
+============================================ */
+
+/* Контейнер заголовка секции: центрированный, ограниченная ширина */
+.section-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 64px;  /* Отступ снизу перед контентом секции */
+}
+
+/* Заголовок секции (H2): крупный, жирный, темный */
+.section-title {
+    font-size: 48px;         /* Крупный размер для заголовков */
+    font-weight: 700;        /* Жирное начертание */
+    color: var(--dark);      /* Темный цвет */
+    margin-bottom: 16px;     /* Отступ после заголовка */
+    line-height: 1.2;        /* Плотный межстрочный интервал */
+}
+
+/* Подзаголовок секции: описательный текст */
+.section-subtitle {
+    font-size: 20px;         /* Средний размер */
+    color: var(--gray-500);  /* Серый цвет для вторичного текста */
+    line-height: 1.6;        /* Удобный для чтения межстрочный интервал */
+}
+
+/* ============================================
+   HERO-СЕКЦИЯ
+   Главная секция сайта с ценностным предложением
+============================================ */
+
+/* Контейнер Hero-секции: градиентный фон, относительное позиционирование */
+.hero {
+    padding: var(--section-padding);  /* Стандартные отступы секций */
+    background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%); /* Градиентный фон */
+    position: relative;  /* Для позиционирования дочерних элементов */
+    overflow: hidden;    /* Скрытие переполнения для анимаций */
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+}
+
+.hero-title {
+    font-size: 64px;
+    font-weight: 700;
+    color: var(--dark);
+    line-height: 1.1;
+    margin-bottom: 24px;
+}
+
+.hero-subtitle {
+    font-size: 20px;
+    line-height: 1.6;
+    color: var(--gray-500);
+    margin-bottom: 32px;
+}
+
+.hero-cta {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 48px;
+}
+
+.hero-visual {
+    position: relative;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-animation {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-logo-animated {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    filter: drop-shadow(0 20px 40px rgba(37, 99, 235, 0.2));
+}
+
+/* ============================================
+   АНИМАЦИИ SVG В HERO-СЕКЦИИ
+   Анимации для создания динамичного визуала
+============================================ */
+
+/* Анимированные круги: вращающиеся фоновые элементы */
+.animated-circle {
+    transform-origin: center;  /* Точка трансформации в центре */
+}
+
+/* Первый круг: вращение по часовой стрелке, 20 секунд */
+.circle-1 {
+    animation: rotate 20s linear infinite;
+}
+
+/* Второй круг: вращение против часовой стрелки (reverse), 15 секунд */
+.circle-2 {
+    animation: rotate 15s linear infinite reverse;
+}
+
+/* Третий круг: вращение по часовой стрелке, 10 секунд */
+.circle-3 {
+    animation: rotate 10s linear infinite;
+}
+
+/* Ключевые кадры анимации вращения */
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);  /* Начальная позиция: 0 градусов */
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Анимация иконки образования (книга): плавное плавание */
+.education-icon {
+    animation: float 6s ease-in-out infinite;  /* Плавная анимация, 6 секунд */
+    transform-origin: center;                   /* Трансформация от центра */
+}
+
+/* Ключевые кадры анимации плавания: вертикальное движение */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px) scale(1);
+    }
+    50% {
+        transform: translateY(-10px) scale(1.05);
+    }
+}
+
+/* Анимация листьев (экология): покачивание из стороны в сторону */
+.leaf-icon {
+    animation: sway 8s ease-in-out infinite;  /* Плавное покачивание, 8 секунд */
+}
+
+/* Ключевые кадры анимации покачивания: вращение */
+@keyframes sway {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(5deg);
+    }
+    75% {
+        transform: rotate(-5deg);
+    }
+}
+
+/* Анимация технологических элементов (схемы): пульсация */
+.tech-elements {
+    animation: pulse-tech 4s ease-in-out infinite;  /* Пульсация, 4 секунды */
+}
+
+/* Ключевые кадры анимации пульсации: изменение масштаба и прозрачности */
+@keyframes pulse-tech {
+    0%, 100% {
+        opacity: 0.6;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.8;
+        transform: scale(1.05);
+    }
+}
+
+/* Плавающие частицы: декоративные элементы для динамики */
+.particle {
+    animation: float-particle 12s ease-in-out infinite;  /* Плавающее движение, 12 секунд */
+}
+
+.particle-1 {
+    animation-delay: 0s;
+    animation-duration: 10s;
+}
+
+.particle-2 {
+    animation-delay: 2s;
+    animation-duration: 12s;
+}
+
+.particle-3 {
+    animation-delay: 4s;
+    animation-duration: 14s;
+}
+
+.particle-4 {
+    animation-delay: 6s;
+    animation-duration: 11s;
+}
+
+@keyframes float-particle {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+        opacity: 0.6;
+    }
+    25% {
+        transform: translate(20px, -30px) scale(1.2);
+        opacity: 0.8;
+    }
+    50% {
+        transform: translate(-15px, -20px) scale(0.9);
+        opacity: 0.7;
+    }
+    75% {
+        transform: translate(10px, -40px) scale(1.1);
+        opacity: 0.9;
+    }
+}
+
+.hero-gradient-blob {
+    width: 400px;
+    height: 400px;
+    background: var(--gradient-hero);
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.3;
+    animation: pulse 4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.3;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.4;
+    }
+}
+
+/* ============================================
+   СЕКЦИЯ "РЕШЕНИЯ/ПРЕИМУЩЕСТВА"
+   Сетка карточек с преимуществами продукта
+============================================ */
+.solutions {
+    padding: var(--section-padding);  /* Стандартные отступы */
+    background: var(--white);         /* Белый фон */
+    position: relative;               /* Для позиционирования псевдоэлементов */
+    overflow: hidden;
+}
+
+.solutions::before {
+    content: '';
+    position: absolute;
+    top: -200px;
+    right: -200px;
+    width: 500px;
+    height: 500px;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(139, 92, 246, 0.05) 100%);
+    border-radius: 50%;
+    filter: blur(100px);
+    z-index: 0;
+}
+
+.solutions .container {
+    position: relative;
+    z-index: 1;
+}
+
+.solutions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+
+/* How It Works Section */
+.how-it-works {
+    padding: var(--section-padding);
+    background: var(--gray-100);
+    position: relative;
+    overflow: hidden;
+}
+
+.how-it-works::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(139, 92, 246, 0.03) 0%, transparent 70%);
+    z-index: 0;
+}
+
+.how-it-works .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Cases Section */
+.cases {
+    padding: var(--section-padding);
+    background: var(--white);
+    position: relative;
+    overflow: hidden;
+}
+
+.cases::after {
+    content: '';
+    position: absolute;
+    bottom: -150px;
+    left: -150px;
+    width: 400px;
+    height: 400px;
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.05) 0%, rgba(37, 99, 235, 0.05) 100%);
+    border-radius: 50%;
+    filter: blur(80px);
+    z-index: 0;
+}
+
+.cases .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* About Section */
+.about {
+    padding: var(--section-padding);
+    background: var(--white);
+    position: relative;
+    overflow: hidden;
+}
+
+.about-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-text h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-top: 48px;
+    margin-bottom: 16px;
+}
+
+.about-text h3:first-child {
+    margin-top: 0;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--gray-500);
+    margin-bottom: 24px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 48px;
+}
+
+.value-item {
+    text-align: center;
+}
+
+.value-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 16px;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+}
+
+.value-item h4 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 8px;
+}
+
+.value-item p {
+    font-size: 14px;
+    color: var(--gray-500);
+    line-height: 1.6;
+}
+
+/* Career Section */
+.career {
+    padding: var(--section-padding);
+    background: var(--gray-100);
+}
+
+.career-intro {
+    max-width: 800px;
+    margin: 0 auto 64px;
+    text-align: center;
+}
+
+.career-intro p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--gray-500);
+}
+
+.career-benefits {
+    margin-bottom: 64px;
+}
+
+.career-benefits h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--dark);
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
+.benefit-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 32px;
+    text-align: center;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -4px rgba(0, 0, 0, 0.12);
+}
+
+.benefit-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.benefit-card h4 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 8px;
+}
+
+.benefit-card p {
+    font-size: 14px;
+    color: var(--gray-500);
+    line-height: 1.6;
+}
+
+.open-positions h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--dark);
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.positions-list {
+    display: grid;
+    gap: 24px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.position-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.position-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px -4px rgba(0, 0, 0, 0.12);
+}
+
+.position-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.position-header h4 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.position-type {
+    font-size: 12px;
+    color: var(--gray-500);
+    background: var(--gray-100);
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-weight: 500;
+}
+
+.position-description {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--gray-500);
+    margin-bottom: 24px;
+}
+
+/* Blog Section */
+.blog {
+    padding: var(--section-padding);
+    background: var(--white);
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 64px;
+}
+
+.blog-card {
+    background: var(--white);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -4px rgba(0, 0, 0, 0.12);
+}
+
+.blog-image {
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.blog-image-placeholder {
+    color: var(--primary);
+    opacity: 0.5;
+}
+
+.blog-content {
+    padding: 24px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-date {
+    font-size: 12px;
+    color: var(--gray-500);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.blog-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 12px;
+    line-height: 1.3;
+}
+
+.blog-excerpt {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--gray-500);
+    margin-bottom: 16px;
+    flex: 1;
+}
+
+.blog-link {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.blog-link:hover {
+    color: var(--accent);
+}
+
+/* Documentation Section */
+.docs {
+    padding: var(--section-padding);
+    background: var(--gray-100);
+}
+
+.docs-categories {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    margin-top: 64px;
+}
+
+.docs-category {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.docs-category:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -4px rgba(0, 0, 0, 0.12);
+}
+
+.docs-category-icon {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    margin-bottom: 24px;
+}
+
+.docs-category h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 8px;
+}
+
+.docs-category > p {
+    font-size: 14px;
+    color: var(--gray-500);
+    margin-bottom: 24px;
+}
+
+.docs-category ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.docs-category ul li {
+    margin-bottom: 12px;
+}
+
+.docs-category ul li a {
+    color: var(--gray-700);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.docs-category ul li a::before {
+    content: '→';
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.docs-category ul li a:hover {
+    color: var(--primary);
+}
+
+/* Support Section */
+.support {
+    padding: var(--section-padding);
+    background: var(--white);
+}
+
+.support-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 64px;
+    margin-bottom: 80px;
+}
+
+.support-option {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 32px;
+    text-align: center;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.support-option:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -4px rgba(0, 0, 0, 0.12);
+    border-color: var(--primary);
+}
+
+.support-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 24px;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+}
+
+.support-option h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 12px;
+}
+
+.support-option p {
+    font-size: 14px;
+    color: var(--gray-500);
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.support-time,
+.support-email {
+    font-size: 12px;
+    color: var(--gray-500);
+    margin-bottom: 24px;
+    font-weight: 500;
+}
+
+.faq-section {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-section h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--dark);
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.faq-list {
+    display: grid;
+    gap: 24px;
+}
+
+.faq-item {
+    background: var(--gray-100);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.faq-item h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 12px;
+}
+
+.faq-item p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--gray-500);
+}
+
+/* Privacy Section */
+.privacy {
+    padding: var(--section-padding);
+    background: var(--gray-100);
+}
+
+.privacy-content {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--white);
+    border-radius: 16px;
+    padding: 64px;
+    box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.08);
+}
+
+.privacy-text h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-top: 32px;
+    margin-bottom: 16px;
+}
+
+.privacy-text h3:first-of-type {
+    margin-top: 0;
+}
+
+.privacy-text p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--gray-500);
+    margin-bottom: 16px;
+}
+
+.privacy-text ul {
+    margin-left: 24px;
+    margin-bottom: 24px;
+}
+
+.privacy-text ul li {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--gray-500);
+    margin-bottom: 8px;
+}
+
+.privacy-text a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.privacy-text a:hover {
+    text-decoration: underline;
+}
+
+/* Contact Section */
+.contact {
+    padding: var(--section-padding);
+    background: var(--gray-100);
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: start;
+    background: var(--white);
+    border-radius: 24px;
+    padding: 64px;
+    box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.08);
+}
+
+.contact-title {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+
+.contact-subtitle {
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--gray-500);
+}
+
+/* ============================================
+   АДАПТИВНОСТЬ (MEDIA QUERIES)
+   Адаптивные стили для разных размеров экранов
+============================================ */
+
+/* ============================================
+   TABLET (768px - 1023px)
+   Планшеты и небольшие ноутбуки
+============================================ */
+@media (max-width: 1023px) and (min-width: 768px) {
+    :root {
+        --section-padding: 80px 0;
+    }
+    
+    .container {
+        padding: 0 24px;
+    }
+    
+    /* Hero */
+    .hero-title {
+        font-size: 48px;
+    }
+    
+    .hero-subtitle {
+        font-size: 19px;
+    }
+    
+    .hero-visual {
+        height: 350px;
+    }
+    
+    .hero-logo-animated {
+        max-width: 350px;
+    }
+    
+    /* Section Headers */
+    .section-title {
+        font-size: 40px;
+    }
+    
+    .section-subtitle {
+        font-size: 19px;
+    }
+}
+
+/* ============================================
+   MOBILE LARGE (481px - 767px)
+   Большие мобильные устройства
+============================================ */
+@media (max-width: 767px) {
+    :root {
+        --section-padding: 80px 0;
+    }
+    
+    .container {
+        padding: 0 20px;
+    }
+    
+    :root {
+        --section-padding: 80px 0;
+    }
+    
+    .container {
+        padding: 0 20px;
+    }
+    
+    /* Hero */
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .hero-title {
+        font-size: 42px;
+        line-height: 1.2;
+    }
+    
+    .hero-subtitle {
+        font-size: 18px;
+    }
+    
+    .hero-visual {
+        height: 300px;
+    }
+    
+    .hero-logo-animated {
+        max-width: 300px;
+    }
+    
+    .hero-gradient-blob {
+        width: 250px;
+        height: 250px;
+    }
+    
+    .hero-cta {
+        flex-wrap: wrap;
+    }
+    
+    /* Section Headers */
+    .section-title {
+        font-size: 36px;
+    }
+    
+    .section-subtitle {
+        font-size: 18px;
+    }
+    
+    /* Solutions Grid */
+    .solutions-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    
+    /* Steps */
+    .steps {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .step:not(:last-child)::after {
+        display: none;
+    }
+    
+    /* Cases Grid */
+    .cases-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    
+    /* Testimonials Grid */
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    
+    /* About */
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .values-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    
+    /* Career */
+    .career-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    
+    .positions-list {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Blog */
+    .blog-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    
+    /* Docs */
+    .docs-categories {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    
+    /* Support */
+    .support-options {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    
+    /* Privacy */
+    .privacy-content {
+        padding: 32px 24px;
+    }
+    
+    /* Contact */
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 48px 24px;
+    }
+    
+    .contact-title {
+        font-size: 32px;
+    }
+    
+    .contact-subtitle {
+        font-size: 16px;
+    }
+    
+    .contact-benefits {
+        margin-top: 24px;
+    }
+    
+    .benefit-item {
+        font-size: 15px;
+    }
+    
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+    }
+}
+
+/* ============================================
+   MOBILE SMALL (до 480px)
+   Маленькие мобильные устройства
+============================================ */
+@media (max-width: 480px) {
+    :root {
+        --section-padding: 64px 0;
+    }
+    
+    .container {
+        padding: 0 16px;
+    }
+    
+    /* Hero */
+    .hero {
+        padding: 80px 0 64px;
+    }
+    
+    .hero-title {
+        font-size: 32px;
+        line-height: 1.2;
+        margin-bottom: 20px;
+    }
+    
+    .hero-subtitle {
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+    
+    .hero-cta {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        margin-bottom: 32px;
+    }
+    
+    .btn-large {
+        width: 100%;
+    }
+    
+    .hero-visual {
+        height: 250px;
+    }
+    
+    .hero-logo-animated {
+        max-width: 200px;
+    }
+    
+    .hero-gradient-blob {
+        width: 180px;
+        height: 180px;
+    }
+    
+    /* Section Headers */
+    .section-header {
+        margin-bottom: 48px;
+    }
+    
+    .section-title {
+        font-size: 28px;
+        margin-bottom: 12px;
+    }
+    
+    .section-subtitle {
+        font-size: 16px;
+    }
+    
+    /* Solutions */
+    .solutions-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .solution-card {
+        padding: 20px;
+    }
+    
+    /* Steps */
+    .steps {
+        gap: 32px;
+    }
+    
+    .step {
+        padding-left: 50px;
+    }
+    
+    .step-number {
+        font-size: 32px;
+    }
+    
+    .step-title {
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+    
+    .step-text {
+        font-size: 14px;
+    }
+    
+    /* Cases */
+    .case-card {
+        padding: 20px;
+    }
+    
+    .case-title {
+        font-size: 20px;
+    }
+    
+    /* Contact */
+    .contact-content {
+        padding: 32px 16px;
+        gap: 32px;
+    }
+    
+    .contact-title {
+        font-size: 28px;
+        margin-bottom: 12px;
+    }
+    
+    .contact-subtitle {
+        font-size: 15px;
+    }
+    
+    .contact-benefits {
+        margin-top: 20px;
+    }
+    
+    .benefit-item {
+        font-size: 14px;
+        margin-bottom: 12px;
+    }
+    
+    /* Footer */
+    .footer {
+        padding: 48px 0 24px;
+        margin-top: 64px;
+    }
+    
+    .footer-content {
+        gap: 32px;
+    }
+    
+    .footer-links {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    
+    .footer-bottom {
+        padding-top: 24px;
+    }
+}
+
+/* ============================================
+   EXTRA SMALL MOBILE (до 375px)
+   Очень маленькие мобильные устройства
+============================================ */
+@media (max-width: 375px) {
+    :root {
+        --section-padding: 48px 0;
+    }
+    
+    .container {
+        padding: 0 12px;
+    }
+    
+    .hero-title {
+        font-size: 28px;
+    }
+    
+    .hero-visual {
+        height: 200px;
+    }
+    
+    .hero-logo-animated {
+        max-width: 180px;
+    }
+    
+    .section-title {
+        font-size: 24px;
+    }
+    
+    .solution-card {
+        padding: 16px;
+    }
+    
+    .case-card {
+        padding: 16px;
+    }
+    
+    .contact-content {
+        padding: 24px 12px;
+    }
+    
+    .contact-title {
+        font-size: 24px;
+    }
+}
+
+/* ============================================
+   LANDSCAPE TABLET (768px - 1024px)
+   Планшеты в альбомной ориентации
+============================================ */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .solutions-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+    
+    .cases-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+    
+    .cases-grid .case-card:last-child {
+        grid-column: 1 / -1;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+    
+    .testimonials-grid .testimonial-card:last-child {
+        grid-column: 1 / -1;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+    
+    .docs-categories {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+    
+    .support-options {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+    
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+    
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+}
+
+/* ============================================
+   LARGE DESKTOP (1440px и выше)
+   Большие десктопные экраны
+============================================ */
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1400px;
+        padding: 0 40px;
+    }
+    
+    .hero-title {
+        font-size: 72px;
+    }
+    
+    .section-title {
+        font-size: 52px;
+    }
+}
+
+
